@@ -1,0 +1,6 @@
+{
+  "name": "DarkShield AI",
+  "description": "Dark Web Threat Intelligence Monitoring System — Detect Early. Understand Risk. Prevent Damage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
